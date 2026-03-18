@@ -1,0 +1,20 @@
+{
+  "name": "India Regional",
+  "primary": "#FF6B35",
+  "primaryLight": "#FFE0D0",
+  "secondary": "#FCBF49",
+  "secondaryLight": "#FFF3D0",
+  "accent": "#2EC4B6",
+  "background": "#FFFDF8",
+  "backgroundDark": "#1C1008",
+  "surface": "#FFFFFF",
+  "textPrimary": "#2D1A08",
+  "error": "#E53E3E",
+  "success": "#38A169",
+  "fonts": {
+    "heading": "Poppins",
+    "body": "Poppins",
+    "regional": "Noto Sans"
+  },
+  "borderRadius": "moderate"
+}

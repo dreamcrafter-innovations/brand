@@ -1,0 +1,16 @@
+{
+  "name": "Educational",
+  "primary": "#1B3A6B",
+  "primaryLight": "#C7D4EE",
+  "secondary": "#F0A500",
+  "secondaryLight": "#FEF3C7",
+  "accent": "#4ECDC4",
+  "background": "#F8FAFC",
+  "backgroundDark": "#0E1827",
+  "surface": "#FFFFFF",
+  "textPrimary": "#1E293B",
+  "error": "#E53E3E",
+  "success": "#38A169",
+  "fonts": { "heading": "Nunito", "body": "Merriweather" },
+  "borderRadius": "moderate"
+}

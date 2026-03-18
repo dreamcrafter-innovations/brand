@@ -1,0 +1,16 @@
+{
+  "name": "Utility",
+  "primary": "#2D3748",
+  "primaryLight": "#E2E8F0",
+  "secondary": "#319795",
+  "secondaryLight": "#E6FFFA",
+  "accent": "#F0A500",
+  "background": "#F8FAFC",
+  "backgroundDark": "#111820",
+  "surface": "#FFFFFF",
+  "textPrimary": "#1E293B",
+  "error": "#E53E3E",
+  "success": "#38A169",
+  "fonts": { "heading": "Inter", "body": "Source Sans Pro" },
+  "borderRadius": "sharp"
+}

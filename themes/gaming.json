@@ -1,0 +1,19 @@
+{
+  "name": "Gaming & Apps",
+  "primary": "#6C3FE8",
+  "primaryLight": "#E4D9FF",
+  "secondary": "#39FF14",
+  "secondaryLight": "#CCFFCC",
+  "accent": "#FF6B6B",
+  "background": "#FAFAFA",
+  "backgroundDark": "#0D0522",
+  "surface": "#FFFFFF",
+  "textPrimary": "#1A1230",
+  "error": "#E53E3E",
+  "success": "#38A169",
+  "fonts": {
+    "heading": "Fredoka One",
+    "body": "Inter"
+  },
+  "borderRadius": "rounded"
+}
